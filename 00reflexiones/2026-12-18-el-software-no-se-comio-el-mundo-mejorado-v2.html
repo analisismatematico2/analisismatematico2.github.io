@@ -1,0 +1,457 @@
+<h2>El software no se comió al mundo: eliminó una capa de fricción (y la volvieron a poner)</h2>
+
+<p><em>Con el caso NVIDIA: cómo la fricción se vuelve renta, la renta se vuelve geopolítica, y la geopolítica se vuelve una advertencia sobre la Tercera Guerra Mundial.</em></p>
+
+<p>
+Esta es una versión corregida y ampliada de la nota anterior (<a href="2026-12-18-el-software-no-se-comio-el-mundo.html">original</a>; <a href="2026-12-18-el-software-no-se-comio-el-mundo-mejorado.html">primera versión mejorada</a>). La idea central sigue siendo la de George Hotz: la tecnología suele eliminar un cuello de botella, pero los incentivos económicos empujan a reintroducir fricción para capturar renta. Eso ya pasó con el software. Puede volver a pasar con la IA.
+</p>
+
+<p>
+Agregué el caso NVIDIA porque es el ejemplo más claro de cómo la fricción deja de ser una decisión de producto y se convierte en una decisión de Estado. También agregué una sección de verificación: separo lo que Hotz dijo (texto original), lo que las fuentes en inglés permiten afirmar, y lo que es interpretación mía. No es lo mismo.
+</p>
+
+<p><strong>Resumen en seis puntos:</strong></p>
+<ol>
+  <li>Hotz: la inteligencia no es la panacea; es el cuello de botella actual de algunas cosas. No se conquista el mundo con tokens.</li>
+  <li>El software no se comió al mundo: eliminó una capa de fricción y después la reintrodujo para beneficio de unas pocas empresas de tecnología.</li>
+  <li>Lo mismo puede pasar con la IA: si los modelos y el hardware quedan encerrados en APIs cerradas, suscripciones y plataformas, la fricción reaparece en otra capa.</li>
+  <li>El caso NVIDIA muestra que el Estado también puede agregar su propia capa de fricción: controles de exportación, aranceles, presión sobre el CEO y "nacionalización" funcional. La vuelta de Jensen Huang no desmiente eso: lo confirma, pero muestra que el Estado no es monolítico y que el método cambió de la decapitación a la reinstalación condicionada.</li>
+  <li>China no está desesperada por los H200: Beijing frena la importación masiva para no depender de EE.UU. Pero las empresas chinas todavía necesitan NVIDIA para entrenar modelos de frontera. Las dos cosas son verdad al mismo tiempo.</li>
+  <li>La advertencia de Hotz: nacionalizar NVIDIA sube las probabilidades de una Tercera Guerra Mundial. La cadena de suministro es relacional y no se administra con un decreto.</li>
+</ol>
+
+<hr>
+
+<h3>1. La cita que ordena todo</h3>
+
+<p>
+El texto base es <em>AI 2040 and the Cult of Intelligence</em> (11 de julio de 2026). Hotz cuenta que él era una de esas personas: leyó a Yudkowsky y pensó que venía un despegue brusco por auto-mejora recursiva. Después se puso a construir hardware en comma y se encontró con la realidad:
+</p>
+
+<blockquote>
+  <p><i>Confronting why these people are wrong requires confronting deep beliefs I hold about myself. Intelligence is not the end all be all, it's just the current bottleneck for a few things. You cannot take over the world with tokens. Software didn't eat the world, it largely removed one layer of friction then reintroduced it for the benefit of a few tech companies.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/07/11/ai-2040.html">AI 2040 and the Cult of Intelligence</a></p>
+</blockquote>
+
+<p>
+<strong>Traducción:</strong> confrontar por qué esta gente está equivocada exige confrontar creencias profundas que tengo sobre mí mismo. La inteligencia no lo es todo; es solo el cuello de botella actual de algunas cosas. No podés tomar el mundo con tokens. El software no se comió al mundo: en gran medida eliminó una capa de fricción y después la reintrodujo para el beneficio de unas pocas empresas de tecnología.
+</p>
+
+<p>
+Dos precisiones. Primero: "software didn't eat the world" es un giro sobre el título del ensayo de Marc Andreessen, <em>Why Software Is Eating the World</em> (Wall Street Journal, 20 de agosto de 2011). Hotz no niega que el software cambió todo; niega que el cambio haya sido una victoria neta para todos. Segundo: el resto del párrafo también importa, porque baja el tono de la fantasía:
+</p>
+
+<blockquote>
+  <p><i>That said, machines, or some hybrid, are long term probably the successor species to humanity. Space is a lot more suited for them than us. But there's no magic tricks machines can do. They are subject to the same laws of the universe and ecology. And there's still no hard takeoff.</i></p>
+</blockquote>
+
+<p>
+Y en el mismo texto: <i>"In reality, there is no correlation effect. No matter how high quality your tokens are, they cannot turn lead into gold."</i> La inteligencia no suspende la física, la logística ni la ecología. Es una herramienta poderosa, no un hechizo.
+</p>
+
+<h3>2. La inteligencia es solo el cuello de botella actual</h3>
+
+<p>
+Un mes después, en <em>Get in losers, we're building AI</em> (1 de diciembre de 2026), Hotz aclara que no se rindió. Reconoce que la IA es más inteligente que él y que se equivocó con la parte alta de una curva S. Pero insiste en que hay otras cosas además de la inteligencia:
+</p>
+
+<blockquote>
+  <p><i>Also, there's other things besides intelligence. As one bottleneck is removed, things move on to the next bottleneck. How good would you have been at predicting the post industrial world from the pre industrial one? Would you have even understood the idea of "software" being the bottleneck? I suspect we don't know yet what it will be. I mean, I have some ideas, but it wouldn't surprise me if they were wrong.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html">Get in losers, we're building AI</a></p>
+</blockquote>
+
+<p>
+<strong>Traducción:</strong> además de la inteligencia, hay otras cosas. Cuando se elimina un cuello de botella, el problema se desplaza al siguiente. ¿Qué tan bien habrías predicho el mundo postindustrial desde el preindustrial? ¿Habrías siquiera entendido la idea de que el "software" podía ser el cuello de botella? Sospecho que todavía no sabemos cuál será el próximo. Tengo algunas ideas, pero no me sorprendería si están equivocadas.
+</p>
+
+<p>
+La idea es simple y incómoda: cada tecnología que elimina un cuello de botella revela el siguiente. Desde el mundo preindustrial era difícil imaginar que el "software" fuera un cuello de botella. Desde el mundo actual es difícil imaginar cuál será el próximo. Puede ser la energía, la fabricación de chips, la logística, la confianza, la burocracia o algo que todavía no tiene nombre.
+</p>
+
+<h3>3. El rentismo: una economía construida sobre la fricción</h3>
+
+<p>
+El diagnóstico económico está en <em>The Last Gasps of the Rent Seeking Class</em> (26 de febrero de 2026). Hotz abre con una cita de Citrini Research:
+</p>
+
+<blockquote>
+  <p><i>Over the past fifty years, the U.S. economy built a giant rent-extraction layer on top of human limitations: things take time, patience runs out, brand familiarity substitutes for diligence, and most people are willing to accept a bad price to avoid more clicks. Trillions of dollars of enterprise value depended on those constraints persisting.</i></p>
+  <p>— Citrini Research, citado por George Hotz en <a href="https://geohot.github.io/blog/jekyll/update/2026/02/26/the-last-gasps-of-the-rent-seeking-class.html">The Last Gasps of the Rent Seeking Class</a></p>
+</blockquote>
+
+<p>
+<strong>Una advertencia de fuente:</strong> esa cita no viene de un paper empírico. Viene de <em>The 2028 Global Intelligence Crisis</em> (22 de febrero de 2026), un "macro memo" ficticio escrito desde junio de 2028. Citrini lo presenta como escenario, no como predicción. La frase sobre los últimos cincuenta años es una afirmación histórica dentro de una ficción; el resto del texto es especulación. Hotz la usa como diagnóstico, y el diagnóstico es discutible, pero no es un dato censal.
+</p>
+
+<p>Hotz sigue:</p>
+
+<blockquote>
+  <p><i>The best anyone can hope for is a free market, with everything properly priced. But for decades, the American market has not been free. It's used purposefully added friction to exploit a time asymmetry between the business and you. ... Enter AI, the great equalizer of time.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/02/26/the-last-gasps-of-the-rent-seeking-class.html">The Last Gasps of the Rent Seeking Class</a></p>
+</blockquote>
+
+<p>
+La asimetría es el corazón del modelo: la empresa tiene tiempo (o puede contratar a alguien en la India para perder el tiempo), el cliente no. Por eso funcionan los call centers, las renovaciones automáticas, las letras chicas, los procedimientos diseñados para que te rindas, los descuentos que solo existen si llamás y esperás cuarenta minutos. No son fallas del sistema: son el sistema.
+</p>
+
+<p>Y el cierre, que es una sentencia:</p>
+
+<blockquote>
+  <p><i>Nobody should build an economy based on rent seeking and increasing friction. I pray the collapse will be swift and legible so that reconstruction (in the right way) can begin as soon as possible.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/02/26/the-last-gasps-of-the-rent-seeking-class.html">The Last Gasps of the Rent Seeking Class</a></p>
+</blockquote>
+
+<p>
+<strong>Traducción:</strong> nadie debería construir una economía basada en el rentismo y el aumento de la fricción. Rezo para que el colapso sea rápido y legible, para que la reconstrucción (bien hecha) empiece cuanto antes.
+</p>
+
+<p>
+Los ejemplos de todos los días son los que ya conocemos: buscar una película o un evento deportivo y que el buscador te esconda el resultado que querés; comparar un pasaje y que la plataforma te muestre otro; cancelar una suscripción y que el botón esté escondido; pedir un descuento y que te atienda una máquina; cien apps para hacer lo que antes hacía una web. La fricción no es un efecto secundario: es el modelo de negocio. Como dice Hotz en otro texto, la IA es el "ecualizador de tiempo" porque un agente no se cansa, no se aburre y no acepta el precio malo para evitar tres clics más.
+</p>
+
+<h3>4. El caso NVIDIA: cuando la fricción se vuelve geopolítica</h3>
+
+<p>
+Acá es donde la nota se cruza con la geopolítica. La historia que circuló en noviembre de 2026 fue la de una amante "espía" y un CEO que supuestamente quería venderle chips a China por influencia de ella. Es una historia causalmente absurda, pero el episodio que la rodea es real y mucho más interesante.
+</p>
+
+<h4>4.1. Lo que pasó (verificado)</h4>
+
+<ul>
+  <li><strong>5 de noviembre de 2026:</strong> Reuters informa que unos <strong>600.000 chips H200</strong> de NVIDIA están almacenados en Hong Kong, esperando entrar a China continental. No es que Washington no autorice la venta: es que <strong>Beijing no aprueba la importación masiva</strong>. Algunas empresas chinas recibieron alrededor de 10.000 chips cada una; las aprobaciones totales podrían ser menos de 200.000, y Beijing quiere que las empresas prioricen procesadores chinos para inferencia.</li>
+  <li><strong>12 de noviembre:</strong> Jensen Huang renuncia como CEO de NVIDIA tras revelaciones de relaciones extramatrimoniales. Una de las mujeres mencionadas es Alice Huang, ex ejecutiva de Megaspeed, una empresa cliente de NVIDIA sospechosa de contrabandear chips a China. La acusación de espionaje es una sospecha de inteligencia estadounidense, no un hecho confirmado: Reuters no pudo contactarla ni confirmar sus vínculos con servicios chinos. Jensen reconoció infidelidades, pero no confirmó específicamente la relación con Alice Huang. Ese mismo día, la Comisión Selecta de China de la Cámara de Representantes publica un comunicado sobre la salida de Huang; Hotz va a enlazar ese tuit al hablar de "the nationalization of NVIDIA".</li>
+  <li><strong>17 de noviembre:</strong> el presidente del directorio, Harvey Jones, dice que no tiene intención de reinstalar a Huang. El directorio crea un comité de seguridad nacional y control de exportaciones. El DOJ y el Departamento de Comercio anuncian que investigan a Megaspeed por posible desvío de chips a China.</li>
+  <li><strong>18 de noviembre:</strong> la CEO interina, Colette Kress, dice en la llamada de resultados que NVIDIA dejó de enviar los H200 con licencia a China; la compañía vendió 2.400 millones de dólares en productos Hopper a China en el trimestre cerrado el 25 de octubre, pero saca esa categoría de su guía futura. El 10-Q de diciembre dirá que solo se envió una fracción de lo autorizado, que NVIDIA absorbió un arancel del 25% que no pudo trasladar a clientes y que registró un cargo de 400 millones de dólares por inventario y compromisos de compra de H200.</li>
+  <li><strong>23 de noviembre:</strong> Trump interviene. El directorio reinstala a Huang. El formulario 8-K presentado ante la SEC dice que el directorio recibió "input from senior levels of the United States government" y que, sobre la base de ese input, la reinstalación no representa un riesgo de seguridad nacional. Trump, en CNBC: "I convinced them. I made the deal"; preguntado si el directorio habría actuado sin él, responde: "The answer is no." La acción sube <strong>31,5%</strong> en un día.</li>
+  <li><strong>1-2 de diciembre:</strong> Trump flota la idea de que el Estado compre una participación en NVIDIA (Semafor, Axios); el precedente es Intel, donde el gobierno quedó con el 9,9% y materiales judiciales muestran que el directorio sintió que no era una negociación. El representante Gregory Meeks dice que el abogado general de NVIDIA, Tim Teter, le testificó que Trump primero pidió el 50% de las ganancias de las ventas de H200 a China, que Teter objetó que no había forma legal de entregar ganancias al gobierno y que la administración armó un mecanismo con un arancel del 25%. Es una acusación sobre testimonio a puertas cerradas, no un hecho probado.</li>
+  <li><strong>9 de diciembre:</strong> NVIDIA presenta su 10-Q atrasado. Reporta investigaciones de la SEC, el DOJ y Comercio; debilidades materiales en controles internos; la suspensión de envíos de H200 a China; el arancel del 25% absorbido; y el cargo de 400 millones de dólares. Una accionista demanda al directorio en Delaware por la reinstalación.</li>
+  <li><strong>16-19 de diciembre:</strong> se conoce una carta de los abogados de NVIDIA al senador demócrata Cory Booker (fechada el 16 de diciembre). Detalla que miembros del directorio y sus representantes hablaron con el secretario del Tesoro, Scott Bessent, y con el director de Inteligencia Nacional, Jay Clayton, entre el 12 y el 16 de noviembre; y que el 22 de noviembre recibieron "input" de Cliff Sims, asesor de seguridad nacional del vicepresidente JD Vance, diciendo que reinstalar a Huang no representaba riesgo de seguridad nacional. La carta no menciona a Trump; Booker señala que eso o omite las conversaciones con el presidente o contradice lo que Trump dijo públicamente.</li>
+  <li><strong>Comentario posterior (23 de noviembre - 2 de diciembre):</strong> Steve Bannon pregunta en su podcast si Estados Unidos "esencialmente nacionalizó" NVIDIA; Eric Bolling responde que "quizás no nacionalización, pero sí una forma de rescate". Scott Galloway dice en Pivot: "I would argue Nvidia has been nationalized." El Cato Institute, el editorial del Wall Street Journal y senadores republicanos critican la intervención. Ben Hunt (Epsilon Theory) escribe que lo que se está nacionalizando es "el Banco de NVIDIA": el Estado instala leadership para poder dirigir sus flujos de caja y sus ventas de chips. Evan Epstein y El País lo llaman capitalismo de Estado; el historiador Nicholas Mulder habla de una "nueva era de nacionalización" que no siempre implica propiedad total.</li>
+</ul>
+
+<p>
+<strong>Qué significa "nacionalización" acá:</strong> no hubo expropiación formal, ni una estatización como la de YPF o la de las minas de cobre. Hubo algo más difícil de nombrar: una <strong>subordinación funcional</strong> de la empresa a la lógica de seguridad nacional y de política industrial. El Estado no es dueño de NVIDIA, pero tiene influencia decisiva sobre quién la dirige, con qué condiciones se venden sus productos, cuánto se queda de la renta y qué riesgo político acepta el directorio. Bannon lo llamó "nationalization"; Galloway también. Hotz usa la misma palabra. Es una metáfora, pero no es una metáfora vacía. La precisión importa: si "nacionalización" significa propiedad estatal, no ocurrió; si significa que el Estado decide quién manda en la empresa estratégica y bajo qué condiciones, ocurrió varias veces en dos semanas.
+</p>
+
+<h4>4.2. Lo que dijo Hotz</h4>
+
+<p>El 13 de noviembre, en <em>First Strike</em>, Hotz escribe:</p>
+
+<blockquote>
+  <p><i>My likelihood of imminent WWIII went up a lot with the nationalization of NVIDIA.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/13/first-strike.html">First Strike</a></p>
+</blockquote>
+
+<p>
+<strong>Fecha y contexto del enlace:</strong> <em>First Strike</em> es del 13 de noviembre, un día después de la renuncia de Huang y diez días antes de su vuelta. El enlace de "the nationalization of NVIDIA" apunta a un tuit de <a href="https://x.com/ChinaSelect/status/2120904763630060015">@ChinaSelect</a> (12 de noviembre) con el comunicado del presidente de la Comisión Selecta de China de la Cámara, John Moolenaar, sobre la salida de Huang. Es decir, Hotz llamó "nacionalización" a la salida forzada del CEO en el contexto de la presión política y regulatoria; no describió una expropiación formal. No encontré un comentario suyo posterior sobre la reinstalación en su blog. La frase de <em>First Strike</em> fue escrita antes de que el Estado lo reinstalara.
+</p>
+
+<p>
+No es una frase suelta. El texto argumenta que China tendrá, si siguen las tendencias, diez veces la electricidad de EE.UU. en diez años; que el compute es una función de la electricidad; que la estrategia racional para EE.UU. sería vender todos los chips posibles a China y usar el dinero para construir fábricas de paneles solares y baterías; y que, en cambio, lo que se ve es pensamiento de suma cero a corto plazo. La conclusión es la parte peligrosa:
+</p>
+
+<blockquote>
+  <p><i>We see a lot of short term zero sum thinking in action. It's very scary what the US "AI race" mentality leads to. When exactly does the race end? Whatever capabilities you have today will eventually be matched, unless… …you believe that you can use ASI in a decapitating first strike.</i></p>
+</blockquote>
+
+<p>
+Hotz no dice que ese primer golpe vaya a funcionar. Dice que probablemente no funcione ("can you outthink steel and drone production?"), pero que no está seguro, y que si funciona "that may be the end". La "nacionalización" de NVIDIA, para él, es la señal de que el Estado está dispuesto a tratar el compute como un activo militar, no como un mercado.
+</p>
+
+<p>El 17 de noviembre, en <em>My Empire of Dirt</em>, sube la apuesta ideológica:</p>
+
+<blockquote>
+  <p><i>The future doesn't need Jensen. The future doesn't need suppliers. The future doesn't need customers, corporate or otherwise. The future definitely doesn't need you. After RSI comes, all the demand will be internally generated, agents working with other agents, everyone else cut out of the loop except them.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/17/my-empire-of-dirt.html">My Empire of Dirt</a></p>
+</blockquote>
+
+<p>
+Su tesis: esa es la ideología de Anthropic y del movimiento EA (Effective Altruism), el "Singleton". La gente que leyó la literatura del doom en LessWrong es la misma que está construyendo el sistema que decía querer evitar. No por maldad de dibujito, sino por grandiosidad y autojusticia: se ven como los únicos lo suficientemente responsables para invocar al demonio y controlarlo. Y el resultado, dice, no es la extinción: es la Tercera Guerra Mundial. El "takeoff" no será lo bastante rápido como para evitar que China y sus aliados reaccionen. Y si la guerra dura más de un año, China gana por capacidad de producción. "Have you ever played an RTS game?"
+</p>
+
+<p>
+El 18 de noviembre, en <em>My Empire of Sunshine and Roses</em>, baja el fatalismo sin abandonarlo. Introduce la "historia diferencial": cambiar el mundo no es acumular cosas que la gente dice que son tuyas, sino alterar el curso de los contrafactuales. Y ofrece su respuesta práctica:
+</p>
+
+<blockquote>
+  <p><i>What I know for sure is that the best we can hope for is fair markets (against monopolies, against internal models, against vertical integration). Linear spend for linear amounts of compute. Produce more than you consume and you continue to exist, but that bar isn't that high.</i></p>
+  <p>— George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/18/my-empire-of-sunshine-and-roses.html">My Empire of Sunshine and Roses</a></p>
+</blockquote>
+
+<blockquote>
+  <p><i>A good world is where there's millions of independent power centers, all capable of collaborating with they see fit [sic], and imposing small costs on each other when they don't. And I can't tell you what that good world looks like, because in that world there is no central planner. There is no one who says what it looks like, it's emergent from the collective interactions of millions. Isn't that the real American Dream?</i></p>
+</blockquote>
+
+<h4>4.3. La cadena de suministro: qué está verificado y qué no</h4>
+
+<p>
+El argumento de Hotz sobre la "nacionalización" se apoya en algo concreto: NVIDIA no es solo una fábrica de GPUs, es un organizador de una cadena de suministro relacional. Eso es verificable. Lo que no está tan verificado son los números que circulan.
+</p>
+
+<p>
+<strong>Verificado:</strong> el rack Vera Rubin tiene alrededor de <strong>1,3 millones de componentes</strong>. Lo dijo Jensen Huang en el GTC Taipei de 2026, lo repitió en el podcast de Lex Fridman y lo reportó CNBC. También es verificable que NVIDIA trabaja con <strong>alrededor de 200 proveedores</strong> (Jensen dixit), con <strong>más de 80 proveedores en más de 20 países</strong> (CNBC) y <strong>150 socios en Taiwán</strong> (GTC Taipei). La empresa reportó <strong>279.000 millones de dólares</strong> en compromisos con proveedores en su último filing ante la SEC.
+</p>
+
+<p>
+<strong>No confirmado por NVIDIA:</strong> la cifra de <strong>1.000 proveedores</strong> y el <strong>85% en Asia Oriental</strong>, junto con la imagen de los acuerdos cerrados con un apretón de manos en un bar. Esa versión circula en un post de X del 15-16 de noviembre y en un cable de AiCoin; el artículo de imlauera.github.io la atribuye a @USAnt_IDEA. Puede ser cierta en orden de magnitud, pero no es un dato oficial. La conclusión de Hotz no depende de la cifra exacta: depende de que la cadena sea relacional, concentrada en Asia y difícil de replicar desde un escritorio en Washington. Eso está bien documentado.
+</p>
+
+<p>
+<strong>La cita de las minas y los pozos petroleros:</strong> el artículo de imlauera cita un reply de Hotz del 16 de noviembre: <i>"Yea, in general when you nationalize something it's better to go for oil rigs or mines, something a bit easier to run."</i> No encontré un archivo independiente que confirme esa cita; solo la reconstrucción del artículo y el post de X al que responde. La uso con esa salvedad. El argumento de fondo es sólido: nacionalizar una mina de cobre es administrar un activo; nacionalizar NVIDIA es intentar administrar un organismo de un millón de piezas y una red de confianza que se construyó durante treinta años.
+</p>
+
+<h4>4.4. China no está desesperada, pero tampoco es autosuficiente</h4>
+
+<p>
+La corrección más importante al relato dominante es esta: <strong>China no está rogando por los H200</strong>. Beijing frena la importación masiva para no profundizar la dependencia de la tecnología estadounidense. La estrategia es sustituir el stack occidental por chips domésticos (Huawei Ascend, Alibaba T-Head, Baidu Kunlunxin, Cambricon) y no atarse a CUDA. Aceptar los H200 resolvería un problema de corto plazo creando una dependencia de largo plazo que China quiere eliminar.
+</p>
+
+<p>
+Pero sería un error convertir eso en "China no necesita a NVIDIA". Los números dicen otra cosa. Según IDC, NVIDIA tenía el 55% del mercado chino de aceleradores para data centers en 2025; en el primer semestre de 2026 bajó al 34%, y Huawei subió al 28%. La migración es real y es más rápida en <strong>inferencia</strong> que en <strong>entrenamiento</strong>. DeepSeek, por ejemplo, optimizó su modelo para inferencia en Ascend y abrió el código de inferencia para esa plataforma; pero sus notas internas filtradas en diciembre de 2026, reportadas por ChinaTechBite, dicen que el pre-entrenamiento sigue siendo 100% NVIDIA y que los chips domésticos todavía no pueden reemplazarlo. Bernstein estima que la brecha tecnológica en chips se redujo de cinco años a dos, pero que el entrenamiento de frontera sigue siendo territorio de NVIDIA.
+</p>
+
+<p>
+Es decir: China quiere dejar de depender de NVIDIA, y al mismo tiempo necesita a NVIDIA para no quedarse atrás en los modelos de frontera. Las dos cosas son verdad. La primera es una decisión de Estado; la segunda es una restricción técnica. El relato de la "espía que convenció a Jensen" no explica ninguna de las dos.
+</p>
+
+<p>
+La hipótesis del artículo de imlauera es que, con la "nacionalización", el verdadero ganador es China. Es una hipótesis razonable, pero no una certeza. China gana tiempo y mercado en inferencia, mientras sigue dependiendo de NVIDIA para entrenamiento. El ganador de corto plazo es la industria doméstica china; el de largo plazo depende de si esa industria cierra la brecha en entrenamiento antes de que EE.UU. decida dejar de vender. Si EE.UU. corta la venta y China no cierra la brecha, pierden los dos; si China cierra la brecha, gana China; si EE.UU. sigue vendiendo, gana NVIDIA y gana el usuario que puede comprar compute. No hay un solo escenario.
+</p>
+
+<p>
+Sobre la historia de la amante: el affaire es real (Jensen lo reconoció), la acusación de espionaje es una sospecha no confirmada, y la idea de que una ejecutiva de una empresa de data centers "lo convenció" de vender chips a China es una inversión causal sin evidencia. NVIDIA llevaba años empujando para vender a China porque es un mercado enorme y porque quería que el mundo se quedara en CUDA (esa es, al menos, la lectura de sus críticos). Eso no necesita una espía: necesita un balance de resultados.
+</p>
+
+<h4>4.5. La "nacionalización" como metáfora (y por qué importa)</h4>
+
+<p>
+Hotz viene usando la idea de "nacionalización" desde 2023. En una entrevista con Latent Space del 20 de junio de 2023, explicando por qué fundó tiny corp, dijo: <i>"What are the odds they nationalize Nvidia?"</i> Era una pregunta, no una predicción. Pero muestra que la idea no apareció en noviembre de 2026: apareció cuando el Estado empezó a tratar el compute como infraestructura estratégica.
+</p>
+
+<p>
+Lo que cambió en noviembre es que la metáfora se volvió literal en un sentido político: el presidente de EE.UU. intervino en la sucesión de un CEO privado, el directorio citó "input" del gobierno, y el mercado celebró con un +31,5%. No hace falta que el Estado compre acciones para que la empresa esté subordinada. Basta con que el directorio sepa que el gobierno puede decidir quién la dirige.
+</p>
+
+<p>
+Y ahí está la crítica técnica de Hotz: si vas a nacionalizar algo, elegí algo que un burócrata pueda administrar sin destruirlo. Una mina de cobre se administra con un gerente, un balance y un sindicato. NVIDIA se administra con relaciones personales, visitas a Taiwán, acuerdos de capacidad y una cadena de 1,3 millones de piezas. Nacionalizarla no es tomar el control: es desmantelarla mientras creés que la controlás.
+</p>
+
+<h4>4.6. ¿La vuelta de Jensen desmiente la "nacionalización"? (actualización, 20/12/2026)</h4>
+
+<p>
+La objeción es razonable: si el Estado iba a nacionalizar NVIDIA, ¿por qué dejó volver al CEO que supuestamente había sido sacado? La respuesta corta: la vuelta no desmiente la tesis; la redefine. Y de paso corrige una confusión de cronología sobre los aranceles.
+</p>
+
+<p>
+<strong>Primero, los "impuestos a las exportaciones".</strong> El arancel del 25% a los H200 (y a chips equivalentes como el MI325X de AMD) no se creó en noviembre de 2026 como parte de la nacionalización. Fue parte del acuerdo de licencias para vender H200 a China que Trump anunció en diciembre de 2025 y que se implementó en enero de 2026 con la Proclamación 11002 (Sección 232) y una regla de BIS. El mecanismo: los chips fabricados en Taiwán entran a EE.UU. para una revisión de seguridad y, si se reexportan a China, pagan 25% al importarse. Los demócratas (Ron Wyden y Richard Neal) alegan que es un impuesto a la exportación disfrazado e inconstitucional; el Congreso y el CRS dicen que la legalidad es discutible y no está resuelta. Antes, en agosto de 2025, NVIDIA y AMD ya habían aceptado compartir el 15% de ingresos por ventas a China para conseguir licencias. Según el testimonio del abogado general Tim Teter que cita el representante Meeks, Trump negoció personalmente con Huang un recorte de las ganancias de las ventas de H200 a China y Teter ayudó a negociar las condiciones de licencia. O sea: el "impuesto" existía antes de la salida de Huang, y la empresa participó de la negociación; no fue un mecanismo creado para castigar al CEO ni un paso de una expropiación.
+</p>
+
+<p>
+<strong>Segundo, ¿quién sacó a Jensen?</strong> Lo verificable es que renunció el 12 de noviembre después de admitir relaciones extramatrimoniales y que el directorio abrió una investigación. No hay evidencia documentada de una orden del Estado. La sospecha de que los halcones anti-China en el Congreso y la administración ayudaron a empujarlo existe y es plausible —SemiAnalysis y varios comentaristas la sostienen, y el comunicado de Moolenaar del 12 de noviembre llama a la salida "firing" y pide nombrar un liderazgo que priorice la seguridad nacional—, pero es interpretación, no conclusión probada. El enlace de Hotz en <em>First Strike</em> apunta justamente a ese comunicado. Cuando escribió "the nationalization of NVIDIA", se refería a ese episodio de presión política; no a una expropiación.
+</p>
+
+<p>
+<strong>Tercero, la vuelta.</strong> El 17 de noviembre el presidente del directorio dijo que no pensaba reinstalar a Huang. Seis días después, el directorio votó por unanimidad reinstalarlo, después de recibir "input from senior levels of the United States government" (8-K) y de una campaña de presión que, según CNBC, NBC, CBS y AP, incluyó a Trump y al vicepresidente JD Vance, al secretario del Tesoro Scott Bessent, al director de Inteligencia Nacional Jay Clayton y a Cliff Sims, asesor de seguridad nacional de Vance. Trump: <i>"I convinced them. I made the deal"</i>; preguntado si el directorio lo habría hecho sin él: <i>"The answer is no."</i> El directorio dice que también consideró a Huang, empleados, inversores, socios y candidatos alternativos, y que la investigación independiente sigue abierta. Pero la secuencia es difícil de reconciliar con la idea de un directorio independiente. Es la definición misma de subordinación: no hace falta que el Estado sea dueño para decidir quién dirige.
+</p>
+
+<p>
+Entonces, ¿por qué reinstalarlo si la tesis era la "decapitación"? Porque la prioridad del Estado no era castigar a NVIDIA, sino asegurar que el activo estratégico siguiera funcionando bajo control político. Hay motivos documentados y atribuidos:
+</p>
+
+<ul>
+  <li><strong>Contrapeso político:</strong> según fuentes citadas por CNBC, Trump y Vance se convencieron de que Huang era una figura singular que impedía que las empresas de modelos cerrados como Anthropic se volvieran demasiado poderosas.</li>
+  <li><strong>El "genio" como activo nacional:</strong> Trump dijo que había que "proteger a nuestros genios" y temía que China lo contratara (CNBC). Decir "nuestro genio" ya trata al CEO como un activo estratégico.</li>
+  <li><strong>El "Banco de NVIDIA":</strong> Ben Hunt (Epsilon Theory) escribió que el Estado está nacionalizando el banco de NVIDIA: instala liderazgo para poder orientar sus flujos de caja y sus ventas de chips, porque NVIDIA financia la construcción de infraestructura de IA. La empresa es demasiado grande y relacional como para reemplazarla por un burócrata; la vuelta de Huang es la versión política de la crítica de Hotz: no reemplazás al operador, lo hacés responsable ante el poder político.</li>
+  <li><strong>Blindaje institucional:</strong> el directorio creó un comité de seguridad nacional y control de exportaciones y la empresa busca un jefe de cumplimiento; el Congreso investiga a Huang y a NVIDIA; una accionista demandó al directorio en Delaware; Trump flotó una participación estatal y el precedente de Intel (9,9%) muestra que el gobierno puede torcer la voluntad de un directorio. Huang, en su declaración al Congreso del 1 de diciembre, mencionó "America" 29 veces, según el conteo de Evan Epstein: el CEO se presenta como campeón nacional.</li>
+</ul>
+
+<p>
+<strong>Cuarto, los límites.</strong> Llamarlo "nacionalización" sigue siendo una hipérbole si se mide por propiedad. No hubo transferencia de acciones —la participación accionaria se flotó, no se propuso formalmente—, el directorio afirma que la investigación sigue y que consideró razones de negocio, y el Estado está dividido: Trump reinstaló al CEO, pero los halcones del Congreso y los demócratas lo investigan, el DOJ persigue a Megaspeed y BIS sigue apretando las licencias. El "Estado" que presiona a NVIDIA no es una sola voluntad. Eso no debilita la tesis de la subordinación; la vuelve más política: no hay un plan central de expropiación, hay facciones estatales compitiendo por controlar el activo, y en todas las variantes la empresa responde ante el Estado más que ante sus accionistas.
+</p>
+
+<p>
+<strong>Quinto, Hotz.</strong> No encontré un comentario suyo posterior sobre la vuelta en su blog: los posts del 23, 29 y 30 de noviembre y del 1 de diciembre no mencionan a Huang ni la reinstalación. No retiró ni matizó la frase de <em>First Strike</em>. Su línea del 17 de noviembre ("the future doesn't need Jensen") era sobre el RSI, no sobre el directorio; la ironía es que el futuro tampoco lo dejó irse. Su propuesta del 1 de diciembre sigue siendo eliminar los controles de exportación de GPU, lo que choca con la dirección que tomó la administración: aranceles, licencias, comités de seguridad y más vigilancia.
+</p>
+
+<p>
+<strong>Conclusión de la actualización:</strong> la vuelta de Huang es la mejor prueba de que la "nacionalización" no fue un error de interpretación de Hotz, sino que cambió de forma. Si nacionalizar es expropiar, no pasó. Si es que el Estado elija quién conduce la empresa, le cobre una parte de las ventas y decida qué se vende y a quién según su criterio geopolítico, pasó, y la vuelta lo confirma: el directorio dijo que no y el presidente dijo que sí. La pregunta honesta no es si NVIDIA fue nacionalizada en el sentido clásico —no lo fue—, sino cuánto de su autonomía le queda cuando el CEO le debe el cargo al presidente y el directorio sabe que el gobierno puede cambiar de opinión.
+</p>
+
+<h3>5. China vs. EE.UU.: dos formas de negocio (con correcciones)</h3>
+
+<p>La comparación que hacíamos en la nota original sigue siendo útil, pero necesita matices. La versión limpia es esta:</p>
+
+<ul>
+  <li><strong>China</strong> publica modelos de pesos abiertos (DeepSeek, Qwen, Kimi, GLM, MiniMax) y te dice: corré el modelo en tu hardware. El modelo es el complemento; el negocio está en los chips, la electricidad, la fabricación y la infraestructura.</li>
+  <li><strong>EE.UU.</strong> te alquila el modelo por API, no te da los pesos, y captura renta en la capa de modelos (OpenAI, Anthropic, Google). El negocio está en la suscripción y en el margen del modelo.</li>
+</ul>
+
+<p>
+Hotz lo dice sin romanticismo: los chinos ven los modelos como su complemento, y "you should commoditize your complement". No lo hacen por altruismo; lo hacen porque les conviene que la capa de arriba sea commodity. Del mismo modo, EE.UU. no es monolítico: Amazon publicó Ergo como pesos abiertos el 1 de diciembre de 2026, NVIDIA anunció Nemotron 4, y Google tiene Neon. La diferencia es de grado y de estrategia, no de naturaleza.
+</p>
+
+<p>
+Una aclaración sobre la frase de la nota original de que "EE.UU. imprime billetes falsos": es una metáfora sobre el señoreaje, no una descripción literal. El dólar no es falso; lo que es real es el privilegio de emitir la moneda de reserva y de obligar al resto del mundo a absorber parte de sus desequilibrios. Ese privilegio es una forma de renta, y es legítimo discutirlo. Pero llamarlo "billetes falsos" mezcla una crítica válida con una exageración que debilita el argumento.
+</p>
+
+<p>Ahora, las correcciones a la nota original:</p>
+
+<ul>
+  <li><strong>"China dice que dentro de 50 años tendremos AGI":</strong> eso no es una posición oficial del gobierno chino. Es una frase de Xiao Jing, científico jefe de Ping An, en una nota de CGTN de 2019. El Plan Quinquenal 2026-2030 menciona la AGI como una dirección a explorar, sin fecha, y plantea una red nacional integrada de compute con acceso inclusivo. La diferencia importa: una cosa es un científico hablando en 2019; otra es un plan de Estado en 2026.</li>
+  <li><strong>"A Jack Ma lo sacaron como CEO de Alibaba por intentar cotizar en EE.UU.":</strong> falso. Jack Ma dejó de ser CEO de Alibaba en 2013 (lo sucedió Jonathan Lu) y dejó la presidencia en 2019 (lo sucedió Daniel Zhang). El IPO de Ant Group se suspendió en noviembre de 2020 y Alibaba fue multada en 2021, pero eso no fue "por intentar cotizar en EE.UU." ni le costó el cargo de CEO.</li>
+  <li><strong>"Todos los productos de Google son del 2000 al 2010":</strong> exagerado. Los productos centrales (Search, Ads, Maps, Gmail, YouTube, Android) son de esa era, pero Google lanzó Gemini, Veo, Waymo, Pixel y Neon después. La crítica válida no es "no lanzaron nada", sino "el producto central se estancó y la monetización se volvió más agresiva".</li>
+  <li><strong>"Microsoft, Amazon, Uber, Reddit, WhatsApp, Instagram son empresas de publicidad":</strong> demasiado amplio. Meta (Instagram/WhatsApp) y Reddit son publicidad; Amazon es retail, cloud y publicidad; Microsoft es software y cloud; Uber es comisiones de movilidad y delivery. La publicidad es una parte del modelo, no el modelo entero. La crítica a la economía de la atención sigue siendo válida para las que sí lo son.</li>
+  <li><strong>"Google Duplex no lo publicaron para ganar más dinero":</strong> Google sí lo mostró en I/O 2018 y lo implementó de forma limitada. Lo que Hotz dice es que Google "pulled down the video" después de darse cuenta de las implicaciones (si todos usan un agente para reservar, los restaurantes no pueden atender el volumen). La versión correcta es "lo limitaron", no "no lo publicaron".</li>
+  <li><strong>"El progreso tecnológico se detuvo en 1971":</strong> es la tesis de wtfhappenedin1971.com, no un consenso. La productividad agregada se desaceleró después de los 70, pero la tecnología no se detuvo: computadoras, internet, biotecnología, energías renovables. Es una provocación útil, no un hecho.</li>
+  <li><strong>"Las universidades no hicieron absolutamente nada":</strong> falso como absoluto. Las universidades produjeron investigación básica que hizo posible internet, CRISPR, las vacunas de ARNm y buena parte de la IA. Lo que sí es criticable es el componente de señalización y credencialismo, y el hecho de que muchas carreras no enseñan lo que dicen enseñar. La crítica de Bryan Caplan en <em>The Case Against Education</em> es sobre eso, no sobre "no investigan".</li>
+</ul>
+
+<h3>6. El riesgo real no es el robot asesino</h3>
+
+<p>En <em>Get in losers</em>, Hotz define su preocupación de seguridad de una manera que vale la pena citar entera:</p>
+
+<blockquote>
+  <p><i>The AI safety I worry about is not AI itself being dangerous or unaligned. It's that, like with every other technology, one group of humans will use it to oppress another group of humans. Not out of control killer robots, but killer robots doing exactly what some evil humans told them to.</i></p>
+</blockquote>
+
+<p>Y la solución que propone no es un comité de ética:</p>
+
+<blockquote>
+  <p><i>It's very important that capabilities remain as even and as widely spread as possible. Bad situations happen when one group thinks, rightly or wrongly, that they have enough of an advantage to wipe out the others with a first strike. The solution to a bad guy with an LLM is a good guy with an LLM.</i></p>
+</blockquote>
+
+<p>
+De ahí sus tres propuestas de regulación: transparencia obligatoria sobre cómo se entrenaron los modelos (datos, hardware, tiempo, técnicas); eliminación de los controles de exportación de GPUs; y, en broma, prohibir el "fearmongering" y los ensayos de 10.000 palabras que buscan captura regulatoria. La segunda es la más relevante para el caso NVIDIA:
+</p>
+
+<blockquote>
+  <p><i>Removal of all export controls and restrictions on GPU sales. These needlessly ratchet up geopolitical tension and long term are detrimental to America. The Chinese will catch up and won't have export controls on their hardware. (fyi, the world doesn't end next year) You stay ahead by being the largest volume manufacturer. If you would rather have a world that runs on NVIDIA instead of Huawei, make sure it's easy to buy NVIDIA. It's a great strategic asset to have the world addicted to your GPUs.</i></p>
+</blockquote>
+
+<p>
+Es una posición incómoda para los dos bandos. Contra los halcones: los controles de exportación no detienen a China, solo retrasan y aceleran la sustitución doméstica. Contra los paladines del libre mercado: el Estado ya está interviniendo, y no va a dejar de hacerlo. La pregunta no es "¿debería el Estado elegir ganadores?", sino "¿qué clase de Estado está eligiendo, y con qué criterio?".
+</p>
+
+<h3>7. Qué implica esto en la práctica</h3>
+
+<ul>
+  <li><strong>La fricción puede ser un modelo de negocio.</strong> Cuando un producto gana dinero haciendo difícil comparar, cancelar, buscar o cambiar, la tecnología "útil" se vuelve un peaje. Eso ya pasó con el software y puede volver a pasar con la IA.</li>
+  <li><strong>La IA puede reducir fricción.</strong> Un agente que compara precios, lee la letra chica, completa trámites, negocia renovaciones o filtra spam devuelve poder al usuario. No es magia: es tiempo y paciencia delegados a una máquina.</li>
+  <li><strong>El mismo truco puede repetirse.</strong> Si la IA queda encerrada en APIs cerradas, suscripciones abusivas o plataformas que controlan el acceso, la fricción reaparece en otra capa. La "nube" ya lo demostró: prometía conveniencia y terminó cobrando por salir.</li>
+  <li><strong>La salida estructural es competencia y control local.</strong> Modelos abiertos, interoperabilidad y capacidad de correr herramientas en hardware propio reducen la dependencia de intermediarios rentistas. Pero "pesos abiertos" no es lo mismo que "código abierto": la licencia de Amazon Ergo, por ejemplo, exige un acuerdo aparte si facturás más de 20 millones de dólares al año como proveedor de modelos como servicio. La apertura también tiene letra chica.</li>
+  <li><strong>El compute no es infinito.</strong> Correr un modelo localmente requiere hardware, electricidad, datos y mantenimiento. La descentralización tiene costos. La pregunta es si esos costos son menores que la renta que cobra el intermediario.</li>
+  <li><strong>La geopolítica no es un detalle.</strong> El caso NVIDIA muestra que la cadena de suministro es un activo político. Si el Estado puede decidir quién dirige la empresa que fabrica los chips, también puede decidir qué se vende, a quién y a qué precio. Eso es fricción a escala industrial.</li>
+</ul>
+
+<h3>8. Verificación de datos</h3>
+
+<p>Esta tabla separa lo que está verificado, lo que es opinión y lo que no pude confirmar. Las fuentes están al final.</p>
+
+<table style="width:100%; border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th style="text-align:left; border-bottom:1px solid #ccc; padding:6px;">Afirmación</th>
+      <th style="text-align:left; border-bottom:1px solid #ccc; padding:6px;">Estado</th>
+      <th style="text-align:left; border-bottom:1px solid #ccc; padding:6px;">Fuente / nota</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:6px; vertical-align:top;">Citas de Hotz (AI 2040, Get in losers, Rent Seeking, First Strike, Empire of Dirt, Sunshine)</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Textos originales en geohot.github.io (julio, diciembre y febrero de 2026; noviembre de 2026).</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Hotz usó la idea de "nacionalización" desde 2023</td><td style="padding:6px; vertical-align:top;">Verificado, con matiz</td><td style="padding:6px; vertical-align:top;">Latent Space, 20/06/2023: "What are the odds they nationalize Nvidia?" Era una pregunta, no una predicción.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">"Oil rigs or mines" (reply del 16/11/2026)</td><td style="padding:6px; vertical-align:top;">No verificado independientemente</td><td style="padding:6px; vertical-align:top;">Solo aparece en la reconstrucción de imlauera.github.io y en el post de X al que responde. No encontré archivo aparte.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Vera Rubin: 1,3 millones de componentes</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">NVIDIA GTC Taipei 2026; CNBC, 25/02/2026; Lex Fridman #494.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">1.000 proveedores, 85% en Asia Oriental</td><td style="padding:6px; vertical-align:top;">No confirmado por NVIDIA</td><td style="padding:6px; vertical-align:top;">Post de X / AiCoin, 15/11/2026. NVIDIA dice ~200 proveedores; CNBC dice 80+ en 20+ países; GTC Taipei dice 150 en Taiwán.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">600.000 H200 atascados en Hong Kong</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Reuters, 05/11/2026 (vía Investing.com, CNA).</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Beijing frena la importación masiva</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Reuters: "Beijing withholds approval for large-scale imports"; aprobaciones &lt;200.000; prioridad a chips domésticos para inferencia.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Jensen renuncia el 12/11 y vuelve el 23/11</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Reuters, 23/11/2026; ABC News; Patrick Boyle, 28/11/2026.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Trump intervino y la acción subió 31,5%</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Reuters; 8-K de NVIDIA; CNBC; Star Tribune, 23/11/2026.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">El arancel del 25% a los H200 se creó en noviembre de 2026 como parte de la nacionalización</td><td style="padding:6px; vertical-align:top;">Falso / cronología invertida</td><td style="padding:6px; vertical-align:top;">Anunciado en diciembre de 2025; Proclamación 11002 (14/01/2026) y regla BIS (15/01/2026). Es parte del acuerdo de licencias H200, no de la salida de Huang. Wyden/Neal alegan que es un impuesto a la exportación inconstitucional; el CRS dice que la legalidad es discutible.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Trump pidió el 50% de las ganancias de H200 y se usó un arancel del 25% como puente</td><td style="padding:6px; vertical-align:top;">Acusación (Meeks), no probada</td><td style="padding:6px; vertical-align:top;">Meeks, 02/12/2026, sobre el testimonio de Tim Teter. El resumen público del comité no menciona reparto de ganancias. Teter advirtió que no había forma legal de entregar ganancias al gobierno; la administración describe el 25% como arancel de importación de Sección 232.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">El Estado sacó a Huang como parte de la nacionalización</td><td style="padding:6px; vertical-align:top;">No verificado</td><td style="padding:6px; vertical-align:top;">Renunció el 12/11 tras el escándalo; no hay evidencia documentada de una orden estatal. Las teorías de SemiAnalysis y All-In son interpretación. El enlace de Hotz en First Strike va al comunicado de Moolenaar (12/11/2026).</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">La vuelta de Huang fue contra la voluntad del directorio</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Harvey Jones dijo el 17/11 que no lo reinstalaría; el 23/11 el directorio votó por unanimidad tras el "input" del gobierno. Trump: "I convinced them. I made the deal"; sobre si el directorio habría actuado sin él: "The answer is no."</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Bessent, Clayton y Sims contactaron al directorio</td><td style="padding:6px; vertical-align:top;">Verificado (carta a Booker)</td><td style="padding:6px; vertical-align:top;">Carta de abogados de NVIDIA al senador Cory Booker, fechada el 16/12/2026 y reportada por NBC, CBS y AP el 18-19/12. La carta no menciona a Trump; Booker señala la contradicción con los dichos del presidente.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">NVIDIA dejó de enviar H200 a China y absorbió el arancel del 25%</td><td style="padding:6px; vertical-align:top;">Verificado</td><td style="padding:6px; vertical-align:top;">Colette Kress, 17-18/11/2026; 10-Q del 09/12/2026: solo una fracción de lo autorizado, arancel del 25% no trasladable, cargo de USD 400 M, USD 2.400 M de Hopper a China en el trimestre; China bloqueó importaciones.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Hotz cambió de opinión después de la vuelta de Huang</td><td style="padding:6px; vertical-align:top;">Sin evidencia</td><td style="padding:6px; vertical-align:top;">Ninguno de sus posts del 23/11 al 01/12 menciona la reinstalación; no retiró First Strike; el 01/12 sigue pidiendo eliminar los controles de exportación de GPU.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">"NVIDIA fue nacionalizada"</td><td style="padding:6px; vertical-align:top;">Metáfora, no expropiación</td><td style="padding:6px; vertical-align:top;">Bannon (War Room/FT), Galloway (Pivot), Hotz (First Strike). No hubo transferencia formal de acciones.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Trump evalúa comprar una participación en NVIDIA</td><td style="padding:6px; vertical-align:top;">Flotado, sin propuesta formal</td><td style="padding:6px; vertical-align:top;">Semafor, 01/12/2026; Axios, 02/12/2026 (precedente Intel: 9,9% y presión documentada, "not a negotiation"). No hubo oferta formal.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Alice Huang era espía china</td><td style="padding:6px; vertical-align:top;">No confirmado</td><td style="padding:6px; vertical-align:top;">Reuters, 25/11/2026: sospecha de inteligencia; no se pudo confirmar; Jensen reconoció infidelidades, no el vínculo con ella.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">"Decapitation strike" se originó el 11/06/2025</td><td style="padding:6px; vertical-align:top;">Falso / no sustentado</td><td style="padding:6px; vertical-align:top;">La frase es de comentaristas en noviembre de 2026 (Liron Shapira, Alexander Wissner-Gross). La cita de Huang del 11/06/2025 ("I pretty much disagree with almost everything") es real, pero no tiene relación con "decapitation".</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">China ya no necesita a NVIDIA</td><td style="padding:6px; vertical-align:top;">Exagerado</td><td style="padding:6px; vertical-align:top;">IDC: NVIDIA 34%, Huawei 28% en el primer semestre de 2026; la migración es fuerte en inferencia, no en entrenamiento. DeepSeek: pre-entrenamiento 100% NVIDIA (notas filtradas, diciembre de 2026).</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Google Neon es "el mejor modelo"</td><td style="padding:6px; vertical-align:top;">Exagerado</td><td style="padding:6px; vertical-align:top;">Neon (18/11/2026): #3 en el Artificial Analysis Intelligence Index (61), #2 en Vals. Es top-tier, no #1 absoluto.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Amazon Ergo es de pesos abiertos</td><td style="padding:6px; vertical-align:top;">Verificado, con licencia restrictiva</td><td style="padding:6px; vertical-align:top;">Amazon, 01/12/2026; licencia exige acuerdo aparte para proveedores de modelos como servicio con ingresos &gt; USD 20 M.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">China dijo "AGI en 50 años"</td><td style="padding:6px; vertical-align:top;">Mal atribuido</td><td style="padding:6px; vertical-align:top;">Xiao Jing (Ping An), CGTN, 2019. El Plan Quinquenal 2026-2030 menciona AGI sin fecha y una red nacional integrada de compute con acceso inclusivo.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">A Jack Ma lo sacaron como CEO por el IPO en EE.UU.</td><td style="padding:6px; vertical-align:top;">Falso</td><td style="padding:6px; vertical-align:top;">Dejó el CEO en 2013 y la presidencia en 2019; el IPO de Ant se suspendió en 2020.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">Google Duplex "no se publicó"</td><td style="padding:6px; vertical-align:top;">Falso</td><td style="padding:6px; vertical-align:top;">Se mostró en I/O 2018 y se implementó de forma limitada. Hotz dice que Google bajó el video, no que no exista.</td></tr>
+    <tr><td style="padding:6px; vertical-align:top;">El progreso tecnológico se detuvo en 1971</td><td style="padding:6px; vertical-align:top;">Tesis, no consenso</td><td style="padding:6px; vertical-align:top;">wtfhappenedin1971.com. La productividad se desaceleró; la tecnología no se detuvo.</td></tr>
+  </tbody>
+</table>
+
+<h3>9. Cierre</h3>
+
+<p>
+El problema no es "el software" ni "la IA" en abstracto. Es qué incentivos mandan. La tecnología puede bajar costos y fricción para todos, o puede convertirse en una nueva capa de peaje. La diferencia la define quién controla la herramienta, y con qué reglas se distribuye.
+</p>
+
+<p>
+El caso NVIDIA agrega una capa que la nota original no tenía: el Estado también puede ser un rentista. No solo las empresas de tecnología agregan fricción; los gobiernos agregan controles de exportación, licencias, aranceles y presión política. A veces lo hacen por seguridad nacional, a veces por captura regulatoria, a veces por ambas. El resultado es el mismo: menos competencia, más dependencia, más renta.
+</p>
+
+<p>
+Hotz termina <em>My Empire of Sunshine and Roses</em> con una pregunta que no es retórica: <i>"Isn't that the real American Dream?"</i> Un mundo con millones de centros de poder independientes, capaces de colaborar cuando quieren e imponerse costos pequeños cuando no quieren. Ese mundo no tiene un planificador central. Es emergente. Y es incompatible con la idea de que un puñado de empresas o un puñado de funcionarios decidan quién puede entrenar un modelo, quién puede comprar un chip y quién puede leer lo que otro escribió.
+</p>
+
+<p>La fricción es una decisión política. La IA también.</p>
+
+<hr>
+
+<h3>Fuentes</h3>
+
+<ul>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/07/11/ai-2040.html">AI 2040 and the Cult of Intelligence</a> (11/07/2026).</li>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html">Get in losers, we're building AI</a> (01/12/2026).</li>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/02/26/the-last-gasps-of-the-rent-seeking-class.html">The Last Gasps of the Rent Seeking Class</a> (26/02/2026).</li>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/13/first-strike.html">First Strike</a> (13/11/2026).</li>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/17/my-empire-of-dirt.html">My Empire of Dirt</a> (17/11/2026).</li>
+  <li>George Hotz, <a href="https://geohot.github.io/blog/jekyll/update/2026/11/18/my-empire-of-sunshine-and-roses.html">My Empire of Sunshine and Roses</a> (18/11/2026).</li>
+  <li>Citrini y Alap Shah, <a href="https://www.citriniresearch.com/p/2028gic">The 2028 Global Intelligence Crisis</a> (22/02/2026).</li>
+  <li>Reuters, <a href="https://www.investing.com/news/stock-market-news/exclusivenvidia-chips-pile-up-in-hong-kong-as-china-withholds-import-approval-5003223">Nvidia chips pile up in Hong Kong as China withholds import approval</a> (05/11/2026).</li>
+  <li>Reuters, <a href="https://www.reuters.com/5f374b32b07b/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/">Huang returns as Nvidia CEO after Trump intervention</a> (23/11/2026).</li>
+  <li>NVIDIA, <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx">Board Reinstates Jensen Huang as President, CEO and Board Director</a> (23/11/2026).</li>
+  <li>CNBC, <a href="https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html">Jensen Huang: Trump sealed deal for Nvidia CEO return</a> (23/11/2026).</li>
+  <li>AP, <a href="https://apnews.com/article/trump-huang-nvidia-china-spies-affairs-e5ab261b27bf80d1562a345923bf6a59">Why Trump wanted Jensen Huang back as Nvidia CEO</a> (23/11/2026).</li>
+  <li>NBC News, <a href="https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421">Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang</a> (18/12/2026).</li>
+  <li>CBS News, <a href="https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/">Nvidia board offers Congress new details on why Jensen Huang was rehired</a> (19/12/2026).</li>
+  <li>AP, <a href="https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a">Nvidia shares some details and faces more questions on Jensen Huang's reinstatement</a> (18/12/2026).</li>
+  <li>Select Committee on China, <a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-statement-on-jensen-huang-s-resignation-from-nvidia">Moolenaar Statement on Jensen Huang's Resignation from NVIDIA</a> (12/11/2026).</li>
+  <li>Wyden y Neal, <a href="https://democrats-waysandmeans.house.gov/sites/evo-subsites/democrats-waysandmeans.house.gov/files/evo-media-document/wyden-neal-nvidia-letter.pdf">carta a Howard Lutnick sobre el arancel del 25% y las licencias H200</a> (12/11/2026).</li>
+  <li>CRS, <a href="https://www.congress.gov/crs-product/LSB11409">Legal Authority for Export Controls and Tariffs on Semiconductor Chips Sold to China</a> (23/03/2026) y <a href="https://www.congress.gov/crs-product/R48642">U.S. Export Controls and China: Advanced Semiconductors</a> (actualizado 11/12/2026).</li>
+  <li>Reuters, <a href="https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/">Takeaways from Nvidia lawyer's testimony on China chip sales</a> (08/12/2026).</li>
+  <li>Tom's Hardware, <a href="https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks">Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China</a> (03/12/2026).</li>
+  <li>Semafor, <a href="https://www.semafor.com/article/11/18/2026/nvidia-halts-sale-of-us-approved-h200-chips-to-china">Nvidia halts sale of US-approved H200 chips to China</a> (18/11/2026).</li>
+  <li>TrendForce, <a href="https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways">NVIDIA's Delayed 10-Q: H200 China Shipments Halted...</a> (10/12/2026).</li>
+  <li>Semafor, <a href="https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang">Trump serious about Nvidia stake as White House monitors Huang</a> (01/12/2026).</li>
+  <li>Axios, <a href="https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel">USA Inc. could become Nvidia's next big shareholder</a> (02/12/2026).</li>
+  <li>Evan Epstein, <a href="https://evanepstein.substack.com/p/nvidias-board-reckoning-the-return">Nvidia's Board Reckoning: The Return of Jensen Huang</a> (08/12/2026).</li>
+  <li>El País, <a href="https://english.elpais.com/economy-and-business/2026-12-06/state-capitalism-american-style-how-trump-normalized-government-involvement-in-big-corporations.html">State capitalism, American-style</a> (06/12/2026).</li>
+  <li>The Wall Street Journal, <a href="https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c">Nvidia and Trump's State Capitalism</a> (23/11/2026).</li>
+  <li>Yahoo Finance / Bloomberg Odd Lots, <a href="https://finance.yahoo.com/technology/articles/could-jensen-huang-no-trump-130054429.html">Could Jensen Huang Say No to Trump if He Demanded a Stake in Nvidia?</a> (11/12/2026).</li>
+  <li>Epsilon Theory / Panoptica, <a href="https://www.panoptica.com/the-day-the-music-died/">The Day the Music Died</a> (01/12/2026).</li>
+  <li>The Independent, <a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-ceo-b3090191.html">Trump got Jensen Huang back atop Nvidia — US security be damned</a> (23/11/2026).</li>
+  <li>ABC News, <a href="https://abcnews.com/Politics/republicans-condemn-jensen-huangs-reinstatement-nvidia-after-trump/story?id=138384161">Some Republicans condemn Jensen Huang's reinstatement</a> (23/11/2026).</li>
+  <li>Star Tribune, <a href="https://www.startribune.com/jensen-huang-nvidia-trump-rehiring-ok/601927414">Call it socialism or state capitalism, Trump's push to rehire Huang is unprecedented</a> (23/11/2026).</li>
+  <li>Patrick Boyle, <a href="https://www.youtube.com/watch?v=bUG55deqDXE">We May Have Just Nationalized Nvidia</a> (28/11/2026).</li>
+  <li>TIKR, <a href="https://www.tikr.com/blog/scott-galloway-nvidia-has-been-nationalized-trumps-team-now-weighs-a-stake-and-intel-shows-what-comes-next">Scott Galloway: "Nvidia Has Been Nationalized"</a> (02/12/2026).</li>
+  <li>CNBC, <a href="https://www.cnbc.com/2026/02/25/first-look-at-nvidias-ai-system-vera-rubin-and-how-it-beats-blackwell.html">First look at Nvidia's AI system Vera Rubin</a> (25/02/2026).</li>
+  <li>Lex Fridman, <a href="https://podcasts.opennash.com/shows/lex-fridman/494-jensen-huang-nvidia-the-4-trillion-company-the-ai-revolution-5d2626/">#494 – Jensen Huang</a> (23/03/2026).</li>
+  <li>Reuters/IDC, <a href="https://www.reuters.com/world/china/chinese-chipmakers-claim-nearly-half-of-local-market-nvidias-lead-shrinks-idc-2026-04-01/">Chinese chipmakers claim nearly half of local market as Nvidia's lead shrinks</a> (01/04/2026).</li>
+  <li>ChinaTechBite, <a href="https://chinatechbite.substack.com/p/an-industry-meeting-notes-released">Industry meeting notes on China's AI training, Ascend 950DT</a> (14/12/2026).</li>
+  <li>Google, <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Introducing Gemini 4 Neon</a> (18/11/2026).</li>
+  <li>Amazon, <a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo</a> (01/12/2026).</li>
+  <li>Fortune, <a href="https://fortune.com/2025/06/11/nvidia-jensen-huang-disagress-anthropic-ceo-dario-amodei-ai-jobs/">Nvidia's Jensen Huang says he disagrees with almost everything Anthropic CEO Dario Amodei says</a> (11/06/2025).</li>
+  <li>Latent Space, <a href="https://latent.space/p/geohot/">Commoditizing the Petaflop — with George Hotz</a> (20/06/2023).</li>
+  <li>Imlauer, <a href="https://imlauera.github.io/nvidia/">Operación psicológica... NVIDIA</a> (10/11/2026).</li>
+</ul>
+
+<p>
+<em>Nota final: las citas de Hotz se reproducen en inglés y se traducen. Las negritas y los corchetes son míos. Las opiniones sobre universidades, publicidad y rentismo son opiniones; los hechos verificables están en la tabla. Actualizado el 20/12/2026 con la vuelta de Jensen Huang, la cronología del arancel del 25% y la carta de NVIDIA al senador Booker. Si encontrás un error, corregilo: la idea es que el texto aguante la lectura en inglés, no que quede lindo en español.</em>
+</p>
